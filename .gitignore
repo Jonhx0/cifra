@@ -1,0 +1,15 @@
+# Ambiente virtual e arquivos temporários do Python.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Banco pessoal: não deve entrar no controle de versão.
+cifra.db
+cifra.db-journal
+cifra.db-wal
+cifra.db-shm
+
+# Arquivos gerados pelo empacotamento.
+build/
+dist/

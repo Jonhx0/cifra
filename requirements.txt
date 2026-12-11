@@ -1,0 +1,6 @@
+# Cifragem e derivação da chave do cofre.
+cryptography==50.0.2
+# Componentes da interface desktop.
+customtkinter==6.0.0
+# Requisições à API de senhas vazadas.
+requests==2.34.2
