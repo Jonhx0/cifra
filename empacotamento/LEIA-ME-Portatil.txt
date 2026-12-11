@@ -1,0 +1,14 @@
+Cifra portátil para Windows x64
+
+1. Extraia o ZIP inteiro para uma pasta gravável no pendrive.
+2. Nessa pasta, abra Cifra.exe. Mantenha a pasta _internal e o arquivo
+   Cifra.portatil junto ao executável. Não é necessário instalar Python.
+3. Na primeira abertura, cadastre a conta local. Para a apresentação,
+   use apenas dados fictícios. O pacote não contém nenhum cofre prévio.
+
+O Cifra cria os arquivos dados/cifra.db e dados/referencia.sqlite3 dentro
+da pasta extraída. Feche todas as instâncias antes de copiar ou mover a
+pasta. Preserve os dois arquivos juntos e ejete o pendrive com segurança.
+
+A consulta opcional ao HIBP e a abertura de sites dependem de conexão
+quando acionadas. Os demais fluxos do cofre funcionam localmente.
